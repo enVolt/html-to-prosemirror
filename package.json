@@ -17,7 +17,7 @@
     "mocha": "^6.2.0"
   },
   "dependencies": {
-    "html-minifier": "4.0.0",
+    "html-minifier": "5.0.1",
     "jsdom": "15.1.1"
   }
 }
